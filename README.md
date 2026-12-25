@@ -6,7 +6,7 @@ nonsynonymous mutations/Mb) from genomic and transcriptomic profiling data
 the [Stomach Adenocarcinoma (TCGA, PanCancer Atlas)](https://www.cbioportal.org/study?id=stad_tcga_pan_can_atlas_2018)
 study (TCGA, *Cell* 2018).
 
-## Why this matters
+## Why this matters 
 
 TMB is a clinically used biomarker for immune checkpoint inhibitor response, but measuring it directly needs whole-exome or large-panel sequencing. If gene expression could approximate TMB, it could be estimated from data generated for other purposes. This project is an exploratory attempt at that idea, not a validated clinical tool.
 
